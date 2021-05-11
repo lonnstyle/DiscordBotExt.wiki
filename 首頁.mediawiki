@@ -13,8 +13,8 @@
 **目前僅支持簡繁中文，如有其他語言的翻譯，請向我發[https://github.com/lonnstyle/DiscordBotExt/pulls Pull Request]
 
 ==項目導覽==
-*[擴展功能列表]
-*[安裝說明]
+*[[擴展功能列表]]
+*[[安裝說明]]
 <s>沒想到所以先不寫</s>
 
 __NOTOC__
