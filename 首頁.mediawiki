@@ -11,7 +11,7 @@
 *且主題程式的<strong>help</strong>可以自動加載所有擴展的使用說明，使用上相較於原版的help指令更為方便。
 *此外，透過[https://github.com/lonnstyle/DiscordBotExt/blob/main/language.py language.py]庫可以切換機器人所使用的語言。
 **目前僅支持簡繁中文，如有其他語言的翻譯，請向我發[https://github.com/lonnstyle/DiscordBotExt/pulls Pull Request]
-
+{{Quote|ABC}}
 ==項目導覽==
 *[[擴展功能列表]]
 *[[安裝說明]]
